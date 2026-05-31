@@ -1,0 +1,108 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.bak
+*.backup
+*.old
+
+# Fortran specific build files
+*.exe
+*.obj
+*.mod
+*.o
+*.lib
+*.dll
+*.exp
+*.ilk
+*.pdb
+*.manifest
+*.stackdump
+
+# Plato IDE specific
+*.plato
+*.plw
+*.pdb
+*.ilk
+PlatoWorkspace/
+*.prj
+*.f95.bak
+
+# Compiled Fortran executables
+a.out
+a.exe
+*.out
+*.exe
+
+# Logs
+*.log
+*.lst
+*.map
+
+# Debug files
+Debug/
+Release/
+x64/
+x86/
+*.debug
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.gz
+*.bz2
+
+# Backup folders
+backup/
+backups/
+old/
+archive/
+
+# Documentation generated
+docs/_build/
+site/
+_site/
+
+# Make sure to keep your source files
+!*.f95
+!*.f90
+!*.f77
+!*.for
+!*.md
+!*.txt
+!*.json
+
+# Test outputs
+test-output/
+test-results/
+*.out.txt
